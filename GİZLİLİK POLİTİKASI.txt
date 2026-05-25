@@ -1,0 +1,26 @@
+GİZLİLİK POLİTİKASI
+
+Son Güncelleme: 25 Mayıs 2026
+
+"İş Emri Tablo" ("Uygulama") olarak gizliliğinize saygı duyuyoruz. Bu Gizlilik Politikası, uygulamamızı kullanırken kişisel verilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklamaktadır.
+
+1. Toplanan Veriler
+Uygulamayı kullanabilmeniz için e-posta adresi, şifre ve kullanıcı kimliği gibi temel hesap bilgileri (Google/Firebase Auth aracılığıyla) toplanabilmektedir. Ayrıca, uygulama içerisindeki iş emirleri, tablolar ve dosyalar bulut altyapısında (Firebase) sizin adınıza yedeklenebilir.
+
+2. Verilerin Kullanımı
+Toplanan veriler yalnızca şu amaçlarla kullanılır:
+- Kullanıcı hesabınızı oluşturmak ve yönetmek,
+- Uygulama içi özelliklerin (veri yedekleme, senkronizasyon vb.) sorunsuz çalışmasını sağlamak,
+- Uygulama hatalarını gidermek ve kullanıcı deneyimini iyileştirmek.
+
+3. Üçüncü Taraflarla Paylaşım
+Kullanıcı verileriniz kesinlikle üçüncü şahıslara veya şirketlere reklam/pazarlama amacıyla satılmaz. Veriler, yalnızca uygulamanın temel altyapısını sağlayan güvenilir servislerle (örneğin Google Firebase) güvenli bir şekilde barındırılır.
+
+4. Veri Güvenliği
+Kullanıcı verilerini korumak için endüstri standardı güvenlik önlemleri alınmaktadır. Ancak internet üzerinden yapılan hiçbir veri aktarımının %100 güvenli olduğu garanti edilemez.
+
+5. Veri Silme ve Kullanıcı Hakları
+Kullanıcılar, diledikleri zaman hesaplarının ve uygulamada saklanan tüm verilerinin silinmesini talep etme hakkına sahiptir. Veri silme adımları aşağıda "Veri Silme Politikası" bölümünde açıklanmıştır.
+
+6. İletişim
+Gizlilik politikamız veya verileriniz ile ilgili her türlü sorunuz için [E-POSTA ADRESİNİZİ BURAYA YAZIN] üzerinden bizimle iletişime geçebilirsiniz.

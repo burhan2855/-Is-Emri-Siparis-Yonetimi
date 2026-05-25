@@ -1,0 +1,18 @@
+HESAP VE VERİ SİLME TALEBİ
+
+Kullanıcılarımız, istedikleri zaman uygulamamızda bulunan hesaplarını ve bu hesaba bağlı tüm verileri kalıcı olarak silme hakkına sahiptir. 
+
+Verilerinizi silmek için aşağıdaki yöntemlerden birini kullanabilirsiniz:
+
+Yöntem 1: Uygulama İçinden (Varsa)
+1. Uygulamayı açın ve hesabınıza giriş yapın.
+2. Ayarlar veya Profil sekmesine gidin.
+3. "Hesabımı Sil" veya "Verilerimi Sil" seçeneğine dokunarak işlemi onaylayın.
+
+Yöntem 2: E-posta İle Talep (Önerilen)
+Uygulamaya kayıt olduğunuz e-posta adresinden bize ulaşarak hesap silme talebinde bulunabilirsiniz.
+- Alıcı: [burhanaydin2855@gmail.com]
+- Konu: Hesap ve Veri Silme Talebi
+- İçerik: Lütfen uygulamanızdaki (İş Emri Tablo) hesabımın ve hesabımla ilişkili tüm yedeklenmiş verilerin (tablolar, iş emirleri vb.) kalıcı olarak silinmesini talep ediyorum.
+
+Veri silme talebiniz bize ulaştıktan sonra, Firebase veritabanımızdaki ve sunucularımızdaki size ait tüm kişisel bilgiler, tablolar ve dosyalar en geç 7 iş günü içerisinde geri döndürülemez şekilde silinecektir.
