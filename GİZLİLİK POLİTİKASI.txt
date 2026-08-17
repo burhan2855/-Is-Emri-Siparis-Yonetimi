@@ -23,4 +23,4 @@ Kullanıcı verilerini korumak için endüstri standardı güvenlik önlemleri a
 Kullanıcılar, diledikleri zaman hesaplarının ve uygulamada saklanan tüm verilerinin silinmesini talep etme hakkına sahiptir. Veri silme adımları aşağıda "Veri Silme Politikası" bölümünde açıklanmıştır.
 
 6. İletişim
-Gizlilik politikamız veya verileriniz ile ilgili her türlü sorunuz için [E-POSTA ADRESİNİZİ BURAYA YAZIN] üzerinden bizimle iletişime geçebilirsiniz.
+Gizlilik politikamız veya verileriniz ile ilgili her türlü sorunuz için burhanaydin2855@gmail.com üzerinden bizimle iletişime geçebilirsiniz.
